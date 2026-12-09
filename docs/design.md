@@ -1,5 +1,3 @@
 # Design
 
-Input → validation or preprocessing → core algorithm → result.
-
-See README for algorithm assumptions and limitations. Unit tests cover selected cases only; no production readiness claim.
+KMP matching of fixed phrases, O(m+n) per phrase. Synthetic examples expose context errors; no monitoring, dispatch, emotion classification or safety-system claim.
